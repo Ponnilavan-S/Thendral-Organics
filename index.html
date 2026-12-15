@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Shop millets, cold-pressed oils, spices and healthy snacks at Thendral Organics.">
+
+    <title>Thendral Organics – Shop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/cart.js" defer></script>
+    <script src="js/app.js" defer></script>
+
+</head>
+
+<body>
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <a class="brand" href="#">
+                Thendral <strong>Organics</strong>
+            </a>
+
+            <nav aria-label="Main navigation">
+
+                <a href="#">Home</a>
+                <a href="#products">Products</a>
+                <a href="#cart">Cart</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+            <p class="cart-summary" aria-live="polite">
+
+                Cart:
+
+                <span id="cart-count">0</span> items |
+
+                <span id="cart-total">₹0.00</span>
+
+            </p>
+
+        </div>
+
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+
+            <div class="hero-inner">
+
+                <p class="eyebrow">
+                    From local farms to your home
+                </p>
+
+                <h1 id="hero-title">
+                    A little more nature in every meal.
+                </h1>
+
+                <p>
+                    Fresh millets and cold-pressed oils from local farms
+                </p>
+
+                <a class="shop-link" href="#products">
+                    Shop now →
+                </a>
+
+                <div class="hero-art" aria-hidden="true">
+
+                    <span>✳</span>
+
+                    <b>
+                        GOODNESS<br>
+                        GROWN NATURALLY
+                    </b>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section class="products-section" id="products" aria-labelledby="products-title">
+
+            <p class="eyebrow">
+                Thoughtfully selected
+            </p>
+
+            <h2 id="products-title">
+                Explore our pantry
+            </h2>
+
+            <p class="section-note">
+                Everyday essentials, chosen with care.
+            </p>
+            <div class="shop-tools">
+
+                <div class="search-wrap">
+
+                    <label for="search-input">
+                        Search products
+                    </label>
+
+                    <input
+                        id="search-input"
+                        type="search"
+                        placeholder="Search millets, oils, spices…"
+                    >
+
+                </div>
+
+
+                <div
+                    id="filter-buttons"
+                    class="filter-buttons"
+                    aria-label="Filter products by category">
+                </div>
+
+            </div>
+            <p id="result-count" class="result-count" aria-live="polite">
+                Showing 10 of 10 products
+            </p>
+            <p id="status" role="status" aria-live="polite">
+                Loading products…
+            </p>
+            <div
+                id="product-grid"
+                class="product-grid"
+                aria-label="Product list">
+
+            </div>
+
+        </section>
+
+        <section class="cart-section" id="cart" aria-labelledby="cart-title">
+
+            <p class="eyebrow">Your selection</p>
+
+            <h2 id="cart-title">Shopping cart</h2>
+
+            <p id="cart-empty">Your cart is empty.</p>
+
+            <ul id="cart-items" class="cart-items" aria-label="Cart products"></ul>
+
+            <p class="cart-grand-total" aria-live="polite">
+                Cart total: <span id="cart-section-total">₹0.00</span>
+            </p>
+
+        </section>
+        <section class="about" id="about">
+
+            <span aria-hidden="true">✳</span>
+
+            <div>
+
+                <p class="eyebrow">
+                    A simpler way to shop
+                </p>
+
+                <h2>
+                    Rooted in nature. Made for everyday living.
+                </h2>
+
+            </div>
+
+            <p>
+                We celebrate familiar ingredients and the goodness of thoughtfully sourced food.
+            </p>
+
+        </section>
+
+    </main>
+    <footer id="contact">
+
+        <div>
+
+            <strong>Thendral Organics</strong>
+
+            <p>
+                12, Gandhipuram, Coimbatore – 641012
+            </p>
+
+            <p>
+                WhatsApp
+                <a href="https://wa.me/919876543210">
+                    98765 43210
+                </a>
+            </p>
+
+            <p>
+                © 2026 Thendral Organics
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
