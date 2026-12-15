@@ -1,4 +1,4 @@
-# Thendral Organics - JRBA Section 2
+# Thendral Organics
 
 Responsive product page using plain HTML, CSS and JavaScript.
 
